@@ -1,3 +1,3 @@
-#Índice de Crónicas De Arkaland
+# Índice de Crónicas De Arkaland
 
-- [Introducción](Introduccion)
+1. [Introducción](Introduccion)
