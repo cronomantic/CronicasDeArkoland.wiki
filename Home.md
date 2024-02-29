@@ -1,3 +1,3 @@
-Welcome to the CronicasDeArkaland wiki!
+#Índice de Crónicas De Arkaland
 
-- (Introducción) [Introduccion]
+- [Introducción](Introduccion)
