@@ -1,4 +1,4 @@
-# Índice de Crónicas De Arkaland
+# Índice de Crónicas De Arkoland
 
 1. [Introducción](Introduccion)
 2. [Día 1](Dia1)

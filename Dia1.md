@@ -10,7 +10,7 @@ Una vez hemos realizado los preparativos que indiqué en la [introducción](Intr
 REM ---- Configuration variables 
 
 REM Name of the game
-SET GAME=CronicasDeArkaland_dia1
+SET GAME=CronicasDeArkoland_dia1
 REM This name will be used as:
 REM   - The file to compile will be test.cyd with this example
 REM   - The name of the TAP file or +3 disk image
@@ -27,7 +27,7 @@ SET LOAD_SCR=%~dp0\IMAGES\000.scr
 REM ---------------------------------
 ```
 
-De momento, vamos a poner como máquina objetivo el Spectrum de 48k, y le cambiamos el nombre al proyecto por `CronicasDeArkaland_dia1`. Con ello nos creamos el archivo `CronicasDeArkaland_dia1.cyd` para empezar a trabajar.
+De momento, vamos a poner como máquina objetivo el Spectrum de 48k, y le cambiamos el nombre al proyecto por `CronicasDeArkoland_dia1`. Con ello nos creamos el archivo `CronicasDeArkoland_dia1.cyd` para empezar a trabajar.
 
 ## Pantalla de presentación
 
@@ -46,7 +46,7 @@ Vamos a crear una pantalla de presentación, indicando el título del juego y el
 ]]
 [[REPCHAR 42,42]]
 *[[TAB 40]]*
-*[[TAB 10 : INK 5]]CRONICAS DE ARKALAND[[INK 6 : TAB 10]]*
+*[[TAB 10 : INK 5]]CRONICAS DE ARKOLAND[[INK 6 : TAB 10]]*
 *[[TAB 40]]*
 *[[TAB 11 : INK 7]]de Javier San José[[INK 6 : TAB 11]]*
 *[[TAB 40]]*
@@ -87,7 +87,7 @@ Con esto tenemos una pantalla de presentación aceptable:
 ]]
 [[REPCHAR 42,42]]
 *[[TAB 40]]*
-*[[TAB 10 : INK 5]]CRONICAS DE ARKALAND[[INK 6 : TAB 10]]*
+*[[TAB 10 : INK 5]]CRONICAS DE Arkoland[[INK 6 : TAB 10]]*
 *[[TAB 40]]*
 *[[TAB 11 : INK 7]]de Javier San José[[INK 6 : TAB 11]]*
 *[[TAB 40]]*
@@ -127,7 +127,7 @@ Y parece que tenemos choque de atributos:
 ]]
 [[REPCHAR 42,42]]
 *[[TAB 40]]*
-*[[TAB 10 : INK 5]]CRONICAS DE ARKALAND[[TAB 10: INK 6]]*
+*[[TAB 10 : INK 5]]CRONICAS DE Arkoland[[TAB 10: INK 6]]*
 *[[TAB 40]]*
 *[[TAB 11 : INK 7]]de Javier San José[[TAB 11: INK 6]]*
 *[[TAB 40]]*
@@ -151,7 +151,7 @@ Así ya queda arreglado:
 
 ![Image3](images/dia001_03.png)
 
-Con esto ya tenemos una pantalla de presentación bastante apañadita. Antes de pasar a lo siguiente, vamos a copiar el contenido del fichero `CronicasDeArkaland_dia1.cyd` al fichero `CronicasDeArkaland.cyd`. Dentro de éste último iremos guardando nuestros progresos y será el fichero con la aventura definitiva.
+Con esto ya tenemos una pantalla de presentación bastante apañadita. Antes de pasar a lo siguiente, vamos a copiar el contenido del fichero `CronicasDeArkoland_dia1.cyd` al fichero `CronicasDeArkoland.cyd`. Dentro de éste último iremos guardando nuestros progresos y será el fichero con la aventura definitiva.
 
 ## Las instrucciones
 
@@ -170,7 +170,7 @@ Ahora vamos a dar una serie de instrucciones simples "in game", porque todos sab
 ]]
 [[REPCHAR 42,42]]
 *[[TAB 40]]*
-*[[TAB 10 : INK 5]]CRONICAS DE ARKALAND[[TAB 10: INK 6]]*
+*[[TAB 10 : INK 5]]CRONICAS DE Arkoland[[TAB 10: INK 6]]*
 *[[TAB 40]]*
 *[[TAB 11 : INK 7]]de Javier San José[[TAB 11: INK 6]]*
 *[[TAB 40]]*
@@ -224,7 +224,7 @@ Ahora voy a hacer un menú, ya que los jugadores que ya se sepan esto querrán s
 ]]
 [[REPCHAR 42,42]]
 *[[TAB 40]]*
-*[[TAB 10 : INK 5]]CRONICAS DE ARKALAND[[TAB 10: INK 6]]*
+*[[TAB 10 : INK 5]]CRONICAS DE Arkoland[[TAB 10: INK 6]]*
 *[[TAB 40]]*
 *[[TAB 11 : INK 7]]de Javier San José[[TAB 11: INK 6]]*
 *[[TAB 40]]*
@@ -277,7 +277,7 @@ Las etiquetas, de momento, van al mismo sitio. Vamos ahora a detallar el funcion
 
 ## Divide y vencerás
 
-De nuevo, vamos a copiar el contenido del fichero `CronicasDeArkaland_dia1.cyd` al fichero `CronicasDeArkaland.cyd`, sustituyendo todo. Y vamos a crear un nuevo fichero para el siguiente día llamado `CronicasDeArkaland_dia2.cyd` dejando sólo la cabecera:
+De nuevo, vamos a copiar el contenido del fichero `CronicasDeArkoland_dia1.cyd` al fichero `CronicasDeArkoland.cyd`, sustituyendo todo. Y vamos a crear un nuevo fichero para el siguiente día llamado `CronicasDeArkoland_dia2.cyd` dejando sólo la cabecera:
 
 ```
 [[
@@ -297,4 +297,4 @@ Nuestra aventura se está alargando, y para evitar copiar todo en el fuente en e
 
 En nuestro caso, como ya tenemos la presentación y las teclas hechas, vamos a guardarlas y empezamos de cero para el texto de las intrucciones. Luego consolidaremos todo a final.
 
-Y con esto, acabamos la jornada número 1.
+Y con esto, acabamos la jornada número 1, no sin antes cambiar Arkaland por Arkoland... :scream:
