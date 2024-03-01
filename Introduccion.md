@@ -12,9 +12,11 @@ Si quieres seguir el desarrollo tú mismo, puedes descargarte el repositorio. De
 
 También necesitarás algún tipo de emulador para realizar las pruebas. El guión `MakeAdv.bat` ejecuta automáticamente el emulador [Zesarux](https://github.com/chernandezba/zesarux) si éste se encuentra dentro de la carpeta `.\tools\zesarux`, con lo que puedes descargarte el mismo e instalarlo allí. Si prefieres otro emulador, puedes ejecutar el TAP o DSK resultante con él.
 
+Otra herramienta bastante útil que puedes necesitar es un resaltador de sintaxis. Puedes usar el [resaltador](https://github.com/cronomantic/chooseyourdestiny-highlighter.git) para VSCode. De momento no está en el repositorio de extensiones de Microsoft, con lo que tendrás que instalarlo manualmente. En la sección *Releases* del repositorio hay un archivo `VSIX` que puedes instalar en tu VSCode.
+
 Y con esto es suficiente de momento. Cualquier nueva necesidad que surja se describirá en el capítulo correspondiente.
 
 ## Agradecimientos
 
-Aprovecho para agradecer a Javier San José por darme permiso para usar su librojuego como muestra, a la gente de [CAAD](https://caad.club/) por poner a disposición del todos su "hemeroteca" y sobre todo a *Tranqui69* por su encomiable labor transcribiendo a la Wiki el texto original.
+Aprovecho para agradecer a *Javier San José* por darme permiso para usar su librojuego como muestra, a la gente de [CAAD](https://caad.club/) por poner a disposición del todos su "hemeroteca" y sobre todo a *Tranqui69* por su encomiable labor transcribiendo a la Wiki el texto original.
 
