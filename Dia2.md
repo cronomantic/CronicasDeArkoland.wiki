@@ -265,7 +265,7 @@ Con esto ya tenemos hecha la generación de personaje. Ha sido fácil, ¿verdad?
 
 ## Números "Pseudoaleatorios"
 
-Un detalle importante es el `RANDOMIZE`. Si consultas el [manual](https://github.com/cronomantic/ChooseYourDestiny/wiki/MANUAL_es), verás que dice que inicializa la semilla del generador de números aleatorio usando el número de fotogramas transcurridos desde que se encendió la máquina. Este tema es bastante *importante* para entender el motivo; va a ser una disertación un poco rollo pero creo que merece la pena para explicación para entender el problema.
+Un detalle importante es el `RANDOMIZE`. Si consultas el [manual](https://github.com/cronomantic/ChooseYourDestiny/wiki/MANUAL_es), verás que dice que inicializa la semilla del generador de números aleatorio usando el número de fotogramas transcurridos desde que se encendió la máquina. Este tema es bastante *importante* para entender el motivo; va a ser una disertación un poco rollo pero creo que merece la pena la explicación para entender el problema.
 
 Un problema clásico de los ordenadores siempre ha sido la generación de números aleatorios. Esto es debido a que un ordenador, por su naturaleza, es de todo menos aleatorio, y de hecho *si fuese aleatorio nos sería inútil*. Siempre queremos que 2+2 sea igual a 4 ¿verdad?
 
