@@ -2,3 +2,4 @@
 
 1. [Introducción](Introduccion)
 2. [Día 1](Dia1)
+3. [Día 2](Dia2)
