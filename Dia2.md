@@ -190,7 +190,7 @@ Gracias a una sugerencia de Pablo Martinez en el canal de Telegram de Retroavent
 [[CENTER : WAITKEY : GOTO GeneracionPersonaje]]
 ```
 
-Pero podemos mejorarlo más. El compilador es capaz de resolver las operaciones que sean constantes, es decir, no dependientes de variables, evitándole el trabajo al motor en el Spectrum, ahorrando tiempo y memoria. Con esto, vamos a hacer las sumas dentro de los `RANDOM`:
+Pero podemos mejorarlo más. El compilador es capaz de resolver las operaciones que sean constantes, es decir, no dependientes de variables, evitándole el trabajo al motor en el Spectrum, ahorrándole tiempo y memoria. Vamos entonces a hacer las sumas dentro de los `RANDOM` directamente:
 
 ```
 [[
@@ -282,11 +282,11 @@ Los que hayan dado sus pinitos en BASIC, recordarán que en los libros del tema 
 El problema es que, con los emuladores, esto ya no sirve. Los emuladores cargan directamente las cintas o los discos, sin necesidad (algunos) de hacer `LOAD""` y de forma acelerada, con lo que el tiempo que se recoge de la variable `FRAMES`, **es siempre el mismo**... Nos hemos cargado la aleatoriedad... :cursing_face:
 El `RANDOMIZE` del **CYD** está basado en el mismo sistema que el del BASIC, así que está sujeto al mismo problema. ¿Qué podemos hacer?
 
-La solución es no depender del tiempo de carga, y basarlo en las interacciones del usuario. Como antes de llegar a esta sección, el jugador va a tener que leer texto y pulsar teclas para avanzar, ese tiempo podemos considerarlo como "suficientemente aleatorio". Por tanto, justo antes de entrar a esta sección, es cuando tenemos que hacer el `RANDOMIZE`.
+La solución es no depender del tiempo de carga, y basarlo en las interacciones del usuario. Como antes de llegar a esta sección, el jugador va a tener que leer texto y pulsar teclas para avanzar, ese tiempo podemos considerarlo como "suficientemente aleatorio". Por tanto, justo antes de entrar a esta sección es cuando tenemos que hacer el `RANDOMIZE`.
 
-Una nota importante, y que puede que hayas notado, es que el programa anterior hace `GOTO` *antes* del `RANDOMIZE`. Esto **no sería correcto**, los números generados son "suficientemente aleatorios", pero para que el generador realmente funcione bien sólo lo tenemos que hacer ésto una vez, justo antes de entrar en esta sección, como ya se ha dicho. Aquí lo estamos haciendo así de momento porque no tenemos realmente nada delante de esta sección, pero en el "producto final", si permitimos volver a hacer tiradas de dados si no estamos satisfechos, lo tendremos que hacer como acabo de indicar, saltándonos el `RANDOMIZE`.
+Una nota importante, y que puede que hayas notado, es que el programa anterior hace `GOTO` a una posición *antes* del `RANDOMIZE`. Esto **no sería correcto**, los números generados así son "suficientemente aleatorios", pero para que el generador realmente funcione bien sólo tenemos que hacer ésto una vez, justo antes de entrar en esta sección, como ya se ha dicho. De momento lo estamos haciendo así porque no tenemos nada delante de esta sección, pero en el "producto final", si permitimos volver a hacer tiradas de dados, lo tendremos que hacer como acabo de indicar, saltándonos el `RANDOMIZE`.
 
-Sin embargo, si permitimos que al final de la aventura o si nos matan volvamos a empezar, no es problema volver a ejecutar el `RANDOMIZE`, ya que habrá pasado un número de fotogramas lo suficientemente grande como para seguir siendo aleatorio. El secreto es que la nueva semilla sea lo suficientemente diferente del valor anterior para generar una secuencia diferente.
+Sin embargo, si permitimos que al final de la aventura o si nos matan volvamos a empezar, no es problema volver a ejecutar el `RANDOMIZE`, ya que habrá pasado un número de fotogramas lo suficientemente grande como para seguir siendo aleatorio. El secreto es que la nueva semilla sea lo suficientemente distinta del valor anterior para generar una secuencia diferente.
 
 Y esto trae a colación un nuevo dilema... ¿Permitimos al jugador que vuelva a tirar los dados?
 
@@ -294,7 +294,7 @@ Y esto trae a colación un nuevo dilema... ¿Permitimos al jugador que vuelva a 
 
 Vamos a ser sinceros. Los que hayan jugado a librojuegos siempre hemos vuelto a tirar los dados cuando ha salido un resultado con el que no estamos conformes. No es lo correcto según las reglas, pero lo hemos hecho.
 
-Tampoco es algo tan raro. Muchos de los juegos de rol convertidos a ordenador tienen en cuenta esta posibilidad en sus creaciones de personajes, y permiten hacer "reroll", es decir, volver a hacer todas tiradas de dados. Lo que no permiten es volver a hacer tiradas individuales hasta que salga el mejor valor para cada estadística. O todo o nada. Algunos, como mucho, dejan sacar una serie de valores y asignarlos como queramos, pero sólo esos valores... Hay muchas posibilidades.
+Tampoco es algo tan raro. Muchos de los juegos de rol convertidos a ordenador tienen en cuenta esta posibilidad en sus creaciones de personajes, y permiten hacer "reroll", es decir, volver a hacer todas tiradas de dados. Lo que no permiten es volver a hacer tiradas individuales hasta que salga el mejor valor para cada estadística. Algunos, como mucho, dejan sacar una serie de valores que luego podemos asignarlos como queramos, pero sólo esos valores... Hay muchas posibilidades para esto.
 
 Javier no detalla esto en su librojuego, dejándolo al criterio y "moral" del jugador. En este caso, voy a tomar la decisión de permitir hacer "reroll", más que nada porque está ya casi hecho para probar la aleatoriedad. Eso sí, se hacen todas las tiradas de nuevo. O todo o nada. Si quisiese ser más estricto, sólo permitiría un cierto número de tiradas, pero lo dejaré así.
 
@@ -382,9 +382,9 @@ Dándole a "No", veremos que la aleatoriedad es bastante convincente:
 
 De momento, si le damos a sí volvemos a la generación del personaje *antes* del `RANDOMIZE`, para comparar resultados. Pero en el futuro irá al comienzo real de la aventura.
 
-De momento, vamos a dejarlo aquí y vamos a copiar el contenido de `CronicasDeArkoland_dia2.cyd` justo después de lo que ya teníamos en `CronicasDeArkoland.cyd`, porque ya tenemos estas partes "completadas", aunque lo tendremos que editar después para ajustarlo todo.
+Y voy a dejarlo aquí por hoy. Vamos a copiar el contenido de `CronicasDeArkoland_dia2.cyd` justo después de lo que ya teníamos en `CronicasDeArkoland.cyd`, porque ya tenemos estas partes "completadas", aunque lo tendremos que editar después para ajustarlo todo.
 
-Vamos a crearnos el fichero `CronicasDeArkoland_dia3.cyd` para el próximo día, con nuestra plantilla habitual:
+Vamos a crearnos el fichero `CronicasDeArkoland_dia3.cyd` para la próxima vez, con nuestra plantilla habitual:
 
 ```
 [[
