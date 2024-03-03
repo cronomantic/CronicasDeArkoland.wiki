@@ -159,7 +159,7 @@ Y esto es lo que obtenemos:
 
 ![Image1](images/dia004_01.png)
 
-# Reorganizando el código
+## Reorganizando el código
 
 Ahora voy a mover la asignación de variables de la rejilla justo después de la asignación de las estadísticas:
 
