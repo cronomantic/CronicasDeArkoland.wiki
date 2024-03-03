@@ -41,7 +41,13 @@ Ahora necesitamos convertirlos a un formato que pueda digerir el compilador. Par
 
 ![Image3](images/dia003_03.png)
 
-Para hacer la conversión, vamos a usarlo así: `.\ChooseYourDestiny\dist\cyd_chr_conv.cmd -w 6 charset.chr charset.json`. Con el parámetro -w, le indicamos el ancho que van a tener los caracteres, que en nuestro caso son 6. Con esto, ya tenemos el fichero `charset.json` que le tendríamos que pasar al compilador. Afortunadamente `MakeAdv.bat` hará este trabajo por nosotros, ya que si encuentra el fichero `charset.json`, lo usará automáticamente.
+Para hacer la conversión, vamos a usarlo así: 
+
+```batch
+.\ChooseYourDestiny\dist\cyd_chr_conv.cmd -w 6 charset.chr charset.json
+```
+
+Con el parámetro -w, le indicamos el ancho que van a tener los caracteres, que en nuestro caso son 6. Con esto, ya tenemos el fichero `charset.json` que le tendríamos que pasar al compilador. Afortunadamente `MakeAdv.bat` hará este trabajo por nosotros, ya que si encuentra el fichero `charset.json`, lo usará automáticamente.
 
 Vamos a probarlo usando el comando `CHAR`, que imprime el caracter con el número indicado. Sabiendo que los caracteres que añadimos empiezan a partir del 144, vamos a generar la primera fila:
 
