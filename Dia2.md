@@ -263,7 +263,7 @@ Pero podemos mejorarlo más. El compilador es capaz de resolver las operaciones 
 
 Con esto ya tenemos hecha la generación de personaje. Ha sido fácil, ¿verdad?
 
-## Números "Pseudoaleatorios"
+## Números "pseudoaleatorios"
 
 Un detalle importante es el `RANDOMIZE`. Si consultas el [manual](https://github.com/cronomantic/ChooseYourDestiny/wiki/MANUAL_es), verás que dice que inicializa la semilla del generador de números aleatorio usando el número de fotogramas transcurridos desde que se encendió la máquina. Este tema es bastante *importante* para entender el motivo; va a ser una disertación un poco rollo pero creo que merece la pena la explicación para entender el problema.
 
