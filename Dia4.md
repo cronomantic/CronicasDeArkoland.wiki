@@ -686,4 +686,4 @@ Pero además, lo guardaremos también en un fichero llamado `CronicasDeArkoland_
 
 Esta plantilla la iremos actualizando para ir incorporando cosas globales, como más variables y nuevas subrutinas, pero nos permitirá probar de forma aislada cada una de las secciones nuevas que vayamos desarrollando.
 
-Y con esto, me despido hasta la siguiente ocasión.:wave::wave:
+Y con esto, me despido hasta la siguiente ocasión. :wave::wave:
