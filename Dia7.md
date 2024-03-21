@@ -1,8 +1,7 @@
 # Dia 7
 
 ## Preparativos del día
-
-Voy a actualizar la versión a la 0.7, teniendo cuidado de no sobreescribir el fichero `tokens.json` y `charset.json`, y modifico es script nuevo para compilar, que se llama `make_adv.cmd` y le cambio el nombre del juego a `CronicasDeArkoland_dia7`:
+Voy a estrenar la actualización a la versión 0.7, teniendo cuidado de no sobreescribir el fichero `tokens.json` y `charset.json`, y modifico es script nuevo para compilar, que se llama `make_adv.cmd` y le cambio el nombre del juego a `CronicasDeArkoland_dia7`:
 
 ```batch
 @echo off  &SETLOCAL
