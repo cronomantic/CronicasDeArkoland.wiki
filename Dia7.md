@@ -484,7 +484,7 @@ Gracias a las mejoras de las versión 0.7, podemos cambiar muchos de los `IF ...
 
 ```
 
-Nótese que he dejado un par de casos con `GOTO`, ya que es más sencillo en esos casos saltar directamente, como al detectar la condición de derrota o victoria.
+Nótese que he dejado un par de `GOTO`, ya que es más sencillo en esos casos saltar directamente, como al detectar la condición de derrota o victoria.
 
 De momento no voy a dedicarme a adecentarlo, ya que queda bastante por hacer para tener una buena base para proseguir la aventura, ya que nos falta el inventario y cómo manejarlo.
 
