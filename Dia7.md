@@ -15,7 +15,7 @@ REM   - The file to compile will be test.cyd with this example
 REM   - The name of the TAP file or +3 disk image
 ```
 
-## Mejoranado en claridad
+## Mejorando en claridad
 
 Gracias a las mejoras de las versión 0.7, podemos cambiar muchos de los `IF ... THEN GOTO`, por estructuras de tipo `IF ... THEN ... ELSE ... ENDIF`, que facilita mucho la legibilidad de nuestro código y nos da comodidad, ya que no hay que declarar tantas etiquetas:
 
